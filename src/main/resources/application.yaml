@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: hello-service-docker
+
+
+server:
+  port:
+    8051
